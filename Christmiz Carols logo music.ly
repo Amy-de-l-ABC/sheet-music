@@ -19,10 +19,10 @@ global = {
 % =========================
 
 trumpetMusic = \relative c'' {
-  R1 | % 1
-  R1 | % 2
-  R1 | % 3
-  R1 | % 4
+  r2 r4 c4 | % 1
+  a8. bes16 c4 c2 | % 2
+  d8. e16 f4 f2 | % 3
+  a8. bes16 c4 f f | % 4
   R1 | % 5
   R1 | % 6
   R1 | % 7
@@ -119,7 +119,7 @@ sleighBellMusic = \drummode {
 
 pianoRight = \relative c' {
   <c f>4 <c f> <c f> <c f> | % 1
-  <a c> <bes f'> <f' a> c| % 2
+  R1 | % 2
   R1 | % 3
   R1 | % 4
   R1 | % 5
