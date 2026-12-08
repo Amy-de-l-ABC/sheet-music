@@ -9,7 +9,7 @@
 }
 
 global = {
-  \key c \major
+  \key f \major
   \time 4/4
   \tempo 4 = 84
 }
@@ -43,11 +43,11 @@ hornMusic = \relative c' {
 }
 
 tubaMusic = \relative c {
-  R1 | % 1
-  R1 | % 2
-  R1 | % 3
-  R1 | % 4
-  R1 | % 5
+  f,2 c | % 1
+  f2. c4 | % 2
+  bes2 a | % 3
+  a g' | % 4
+  c, c' | % 5
   R1 | % 6
   R1 | % 7
   R1 | % 8
@@ -111,7 +111,7 @@ sleighBellMusic = \drummode {
 % =========================
 
 pianoRight = \relative c' {
-  R1 | % 1
+  <cf>4  | % 1
   R1 | % 2
   R1 | % 3
   R1 | % 4
