@@ -38,8 +38,8 @@ hornMusic = \relative c' {
   a8. c16 f8. a16 g8. fis16 g8. d16 | % 4
   f8. e16 e8. f16 g4 a8. g16 | % 5
   f8. g16 a8. bes16 c4 \tuplet 3/2 {a8 g f} | % 6
-  f8. d16 f8. g16 c,4 \tuplet 3/2 {d8 c bes} | % 7
-  a8. c16 f8. g16 \tuplet 3/2 {g8 fis g} bes8. e,16 | % 8
+  e8. d16 e8. f16 c4 \tuplet 3/2 {d8 c bes} | % 7
+  a8. c16 f8. a16 \tuplet 3/2 {g8 fis g} bes8. e,16 | % 8
   f1~ | % 9
   f1
 }
