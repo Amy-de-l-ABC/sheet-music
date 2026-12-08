@@ -22,13 +22,13 @@ trumpetMusic = \relative c'' {
   r2 r4 c4 | % 1
   a8. bes16 c4 c2 | % 2
   d8. e16 f4 f2 | % 3
-  a8. bes16 c4 f f | % 4
-  R1 | % 5
-  R1 | % 6
-  R1 | % 7
-  R1 | % 8
-  R1 | % 9
-  R1
+  a,8. bes16 c4 f f | % 4
+  d8. c16 bes4 bes c | % 5
+  a c f, a | % 6
+  g bes c e | % 7
+  f1~ | % 8
+  f~ | % 9
+  f
 }
 
 hornMusic = \relative c' {
