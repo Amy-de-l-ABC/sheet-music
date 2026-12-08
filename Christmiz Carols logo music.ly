@@ -28,6 +28,7 @@ trumpetMusic = \relative c'' {
   g bes c e | % 7
   f1~ | % 8
   f~ | % 9
+  f~
   f
 }
 
@@ -41,6 +42,7 @@ hornMusic = \relative c' {
   e8. d16 e8. f16 c4 \tuplet 3/2 {d8 c bes} | % 7
   a8. c16 f8. a16 \tuplet 3/2 {g8 fis g} bes8. e,16 | % 8
   f1~ | % 9
+  f1~
   f1
 }
 
@@ -55,6 +57,7 @@ tubaMusic = \relative c {
   R1 | % 8
   R1 | % 9
   R1
+  r1
 }
 
 % =========================
@@ -72,6 +75,7 @@ snareMusic = \drummode {
   R1 | % 8
   R1 | % 9
   R1
+  r1
 }
 
 cymbalMusic = \drummode {
@@ -85,19 +89,21 @@ cymbalMusic = \drummode {
   R1 | % 8
   R1 | % 9
   R1
+  r1
 }
 
 chimeMusic = \relative c'' {
   R1 | % 1
-  R1 | % 2
-  R1 | % 3
-  R1 | % 4
-  R1 | % 5
-  R1 | % 6
-  R1 | % 7
-  R1 | % 8
-  R1 | % 9
-  R1
+  r2 c2 | % 2
+  bes a | % 3
+  a f' | % 4
+  c c | % 5
+  a f | % 6
+  g f | % 7
+  a bes | % 8
+  a8 a a4 a8 a a4 | % 9
+  a8 c f, g a2~
+  a1
 }
 
 sleighBellMusic = \drummode {
@@ -111,6 +117,7 @@ sleighBellMusic = \drummode {
   R1 | % 8
   R1 | % 9
   R1
+  r1
 }
 
 % =========================
@@ -128,6 +135,7 @@ pianoRight = \relative c' {
   R1 | % 8
   R1 | % 9
   R1
+  r1
 }
 
 pianoLeft = \relative c {
@@ -141,6 +149,7 @@ pianoLeft = \relative c {
   R1 | % 8
   R1 | % 9
   R1
+  r1
 }
 
 % =========================
