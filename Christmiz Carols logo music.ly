@@ -111,8 +111,8 @@ sleighBellMusic = \drummode {
 % =========================
 
 pianoRight = \relative c' {
-  <cf>4  | % 1
-  R1 | % 2
+  <c f>4 <c f> <c f> <c f> | % 1
+  <a c> <bes f'> <f' a> c| % 2
   R1 | % 3
   R1 | % 4
   R1 | % 5
